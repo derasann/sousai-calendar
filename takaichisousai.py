@@ -56,6 +56,7 @@ html, body, [class*="css"] {
 
 st.title("🗞️ 高市総理の一日")
 st.caption("by NODERA チーム早苗みやぎ — [youtube.com/@NODERASANTV](https://www.youtube.com/@NODERASANTV)")
+st.caption("写真出典：[首相官邸ホームページ](https://www.kantei.go.jp/)ほか（トリミングして使用）")
 # ===== モード選択 =====
 mode = st.radio("表示モードを選択：", ["カード表示", "カレンダー表示"])
 
